@@ -22,7 +22,7 @@
 
 I am **Joshua Jacome**, a **Systems Engineering student in Ecuador** and **Full Stack Developer**. I build software that saves people real time: web apps, AI-powered products, process automation (RPA) and tools for the field, from a GPS copilot for off-road racing to a robot that downloads a company's entire accounting system on its own.
 
-Through **devIA**, my software and AI agency, I deliver projects for real clients: automation robots, digital menus, prospecting tools and websites. I also enjoy low-level work, like reverse-engineering an abandoned diagnostic tablet to bring it back to life.
+Through **devIA**, my software and AI agency, I deliver projects for real clients: automation robots, digital menus, prospecting tools and websites. I also enjoy low-level work, like reverse-engineering a diagnostic tablet whose manufacturer cut off updates, until every function worked again.
 
 ### Certification
 
@@ -80,7 +80,7 @@ Through **devIA**, my software and AI agency, I deliver projects for real client
 | :--- | :--- | :--- |
 | **[Rally Copilot](https://github.com/imTraed/rally-copilot)** | **Off-road GPS copilot (GPL-3.0)**<br>Navigation for rally raid: off-route alarm, ghost mode against rival times, smartwatch alerts, GPX and Wikiloc routes, web app and native Android. | `Python` `Flask` `JavaScript` `MapLibre` `Java` |
 | **[Bob-QA Gatekeeper](https://github.com/imTraed/Bob-QA-Gatekeeper)** | **IBM Bob Hackathon 2026**<br>Human review gate for AI-generated code: approvals, rejections, risk analysis and audit reports. | `Python` `Flask` `SQLAlchemy` `SQLite` |
-| **[XTOOL X100PAD2 Revival](https://github.com/imTraed/xtool-x100pad2-revival)** | **Reverse engineering**<br>Four months bringing an abandoned automotive diagnostic tablet back to full working order by tracing its native license logic. | `Ghidra` `radare2` `ARM` `Android` |
+| **[XTOOL X100PAD2 Revival](https://github.com/imTraed/xtool-x100pad2-revival)** | **Reverse engineering**<br>The manufacturer cut off updates and the premium functions locked: I reverse-engineered the stripped ARM native engine, reproduced the encrypted serial handshake and restored every function offline. | `Ghidra` `radare2` `ARM` `Android` |
 | **[FORJA](https://github.com/imTraed/forja)** | **Personal training PWA**<br>Routines, weight progression, rest timers and food lookup by barcode, with no backend. | `JavaScript` `HTML` `CSS` `PWA` |
 | **[YOLO Camera](https://github.com/imTraed/yolo-camara)** | **Real-time object detection**<br>YOLO26 on webcam or video with GPU/CPU fallback, road mode and Spanish labels. | `Python` `YOLO26` `OpenCV` `PyTorch` |
 | **[Botinsta](https://github.com/imTraed/Botinsta)** | **Instagram growth bot (educational)**<br>Human-like automation with warm-up, active hours, limits and error recovery. Runs on Android with Termux. | `Python` `instagrapi` `Termux` |
