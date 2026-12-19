@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Joshua (Traed)</h1>
+<h1 align="center">Hi, I'm Joshua (iTraed)</h1>
 <h3 align="center">Full Stack Developer | Python, AI & Automation | Systems Engineering Student</h3>
 
 <p align="center">
