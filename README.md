@@ -95,7 +95,7 @@ Private code. Each repository is a showcase with screenshots and a description o
 | **[Tobucks](https://github.com/imTraed/Tobucks)** | **AI movie recommender**<br>Natural-language AI concierge, self-growing catalog, auto translation and trailers, D3.js taste graph. | `Flask` `Llama 3.3` `SQLAlchemy` `D3.js` |
 | **[Trackup RPA for NALUEC](https://github.com/imTraed/naluec-trackup-rpa)** | **Accounting automation**<br>Robot that downloads and organizes every report of a company from Contífico, with licensing and encrypted credentials. | `Python` `Selenium` `Tkinter` |
 | **[DevIA Lead Bot](https://github.com/imTraed/devia-lead-bot)** | **Prospecting tool**<br>Google Maps business capture, local mini-CRM and verified WhatsApp follow-up. | `Python` `Selenium` `Playwright` `SQLite` |
-| **[CASANO QR Menu](https://github.com/imTraed/casano-menu-qr)** | **Digital menu for a food shop**<br>QR menu with a hidden admin panel, instant price updates and printable table cards. | `React` `TypeScript` `Cloudflare Workers` |
+| **[CASANO QR Menu](https://github.com/imTraed/casano-menu-qr)** | **Digital menu for a food shop**<br>QR menu with an admin panel, instant price updates and printable table cards. | `React` `TypeScript` `Cloudflare Workers` |
 | **[devIA Website](https://github.com/imTraed/devia-agency-web)** | **Agency website**<br>Interface-style site with four full-screen panels and a dedicated mobile experience. | `HTML` `CSS` `JavaScript` |
 | **[Be Models Website](https://github.com/imTraed/bemodels-web)** | **Website proposal**<br>Editorial full-screen project slider and galleries for a modeling agency. | `Tailwind CSS` `GSAP` |
 
