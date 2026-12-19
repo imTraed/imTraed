@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer | Python, AI & Automation | Systems Engineering Student</h3>
 
 <p align="center">
-  <a href="https://imtraed.github.io/">
+  <a href="https://itraed.com/">
     <img src="https://img.shields.io/badge/View_Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:joshua1756j@gmail.com">
