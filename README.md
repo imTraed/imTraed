@@ -16,11 +16,7 @@
   </a>
 </p>
 
-<p align="center"><a href="#english">English</a> | <a href="#español">Español</a></p>
-
 ---
-
-## English
 
 ### About Me
 
@@ -113,46 +109,3 @@ Private code. Each repository is a showcase with screenshots and a description o
 - **Data analysis:** SPSS, Excel and Google Forms for frequency tables and cross-tabulations; Matplotlib, Jupyter and Google Colab for charts.
 - **Linux & systems:** Ubuntu, Kali Linux and Parrot OS: files, permissions, users, processes, packages and basic networking.
 - **Further exploration:** 3D graphics, RGB image matrices, Pygame, Three.js and digital business planning.
-
----
-
-## Español
-
-### Sobre mí
-
-Soy **Joshua Jácome**, **estudiante de Ingeniería en Sistemas en Ecuador** y **desarrollador Full Stack**. Construyo software que ahorra tiempo real a las personas: aplicaciones web, productos con IA, automatización de procesos (RPA) y herramientas para el campo, desde un copiloto GPS para carreras off-road hasta un robot que descarga solo todo el sistema contable de una empresa.
-
-Con **devIA**, mi agencia de software e IA, entrego proyectos para clientes reales: robots de automatización, menús digitales, herramientas de prospección y sitios web. También disfruto el trabajo de bajo nivel, como hacer ingeniería inversa a una tablet de diagnóstico abandonada para devolverla a la vida.
-
-### Certificación
-
-**IBM Bob Hackathon 2026 - Certificado de finalización** (lablab.ai / NativelyAI, 15 al 17 de mayo de 2026). Otorgado por desempeño sobresaliente, asistencia y por completar y presentar una solución basada en IBM. Proyecto: [Bob-QA Gatekeeper](https://github.com/imTraed/Bob-QA-Gatekeeper), un "peaje de seguridad" que detiene el código generado por IA hasta que una persona lo revisa y aprueba, con análisis de riesgo y reportes de auditoría.
-
-### Proyectos de código abierto
-
-- **[Rally Copilot](https://github.com/imTraed/rally-copilot)** (GPL-3.0): copiloto GPS off-road con alarma de fuera de ruta, modo fantasma contra los tiempos de los rivales, alertas al reloj, rutas GPX y Wikiloc, app web y Android nativo.
-- **[Bob-QA Gatekeeper](https://github.com/imTraed/Bob-QA-Gatekeeper)**: revisión humana de código generado por IA, hecho para el IBM Bob Hackathon 2026.
-- **[XTOOL X100PAD2 Revival](https://github.com/imTraed/xtool-x100pad2-revival)**: cuatro meses de ingeniería inversa para revivir una tablet de diagnóstico automotriz abandonada.
-- **[FORJA](https://github.com/imTraed/forja)**: PWA de entrenamiento personal con rutinas, progresión de pesos, descansos y comidas por código de barras.
-- **[YOLO Camera](https://github.com/imTraed/yolo-camara)**: detección de objetos en tiempo real con YOLO26 y la cámara.
-- **[Botinsta](https://github.com/imTraed/Botinsta)**: bot educativo de crecimiento en Instagram con comportamiento humano.
-- **[Ports para R36S](https://github.com/imTraed/Minecraft-PE-R36S-Optimized-Port)**: Minecraft Bedrock y [arreglos para Forager](https://github.com/imTraed/Forager-Port-R36S-Fixes) en ArkOS.
-
-### Productos y trabajo con clientes
-
-Código privado. Cada repositorio es una vitrina con capturas y la explicación de lo que se construyó.
-
-- **[Tobucks](https://github.com/imTraed/Tobucks)**: recomendador de películas con IA, catálogo que crece solo, traducción y tráilers automáticos.
-- **[Trackup RPA para NALUEC](https://github.com/imTraed/naluec-trackup-rpa)**: robot que descarga y organiza todos los reportes contables de una empresa desde Contífico.
-- **[DevIA Lead Bot](https://github.com/imTraed/devia-lead-bot)**: captura de negocios en Google Maps, mini-CRM y seguimiento por WhatsApp.
-- **[Menú QR CASANO](https://github.com/imTraed/casano-menu-qr)**: menú digital con panel admin oculto y precios al instante.
-- **[Sitio web de devIA](https://github.com/imTraed/devia-agency-web)**: sitio tipo interfaz con cuatro paneles y experiencia móvil dedicada.
-- **[Sitio web Be Models](https://github.com/imTraed/bemodels-web)**: propuesta editorial con slider de proyectos y galerías.
-
-### Experiencia académica y práctica
-
-- **PostgreSQL y pgAdmin 4:** transacciones simultáneas, actualizaciones perdidas, bloqueo de filas con `SELECT FOR UPDATE` y aislamiento `READ COMMITTED` / `REPEATABLE READ`.
-- **Análisis de datos:** SPSS, Excel y Google Forms para tablas de frecuencia y tablas cruzadas; Matplotlib, Jupyter y Google Colab para gráficos.
-- **Linux y sistemas:** Ubuntu, Kali Linux y Parrot OS: archivos, permisos, usuarios, procesos, paquetes y redes básicas.
-- **Exploración adicional:** gráficos 3D, matrices de imágenes RGB, Pygame, Three.js y planificación de negocios digitales.
-
