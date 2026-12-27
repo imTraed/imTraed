@@ -47,6 +47,7 @@ Through **devIA**, my software and AI agency, I deliver projects for real client
   <strong>Backend, Data & AI</strong><br>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
@@ -57,6 +58,8 @@ Through **devIA**, my software and AI agency, I deliver projects for real client
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3&logoColor=black" alt="D3.js" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -78,10 +81,11 @@ Through **devIA**, my software and AI agency, I deliver projects for real client
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Rally Copilot](https://github.com/imTraed/rally-copilot)** | **Off-road GPS copilot (GPL-3.0)**<br>Navigation for rally raid: off-route alarm, ghost mode against rival times, smartwatch alerts, GPX and Wikiloc routes, web app and native Android. | `Python` `Flask` `JavaScript` `MapLibre` `Java` |
+| **[Rally Copilot](https://github.com/imTraed/rally-copilot)** | **Off-road GPS copilot (GPL-3.0)**<br>Navigation for rally raid: it warns you the moment you leave the route, even on a cheap smartwatch without its app, and compares your pace with your rivals'. GPX and Wikiloc routes, web app and [Android app](https://github.com/imTraed/rally-copilot/releases/latest). | `Python` `Flask` `JavaScript` `MapLibre` `Java` |
 | **[Bob-QA Gatekeeper](https://github.com/imTraed/Bob-QA-Gatekeeper)** | **IBM Bob Hackathon 2026**<br>Human review gate for AI-generated code: approvals, rejections, risk analysis and audit reports. | `Python` `Flask` `SQLAlchemy` `SQLite` |
 | **[XTOOL X100PAD2 Revival](https://github.com/imTraed/xtool-x100pad2-revival)** | **Reverse engineering**<br>The manufacturer cut off updates and the premium functions locked: I reverse-engineered the stripped ARM native engine, reproduced the encrypted serial handshake and restored every function. | `Ghidra` `radare2` `ARM` `Android` |
-| **[FORJA](https://github.com/imTraed/forja)** | **Personal training PWA**<br>Routines, weight progression, rest timers and food lookup by barcode, with no backend. | `JavaScript` `HTML` `CSS` `PWA` |
+| **[FORJA](https://github.com/imTraed/forja)** | **Personal trainer for your phone**<br>Builds your routine from over 1,300 exercises, decides when to add weight and logs your food by barcode or photo (beta). Free, no accounts, and it works without internet. [Open it](https://itraed.com/forja/). | `JavaScript` `PWA` `IndexedDB` `SigLIP 2` |
+| **[Tobucks 1.0](https://github.com/imTraed/Tobucks-1.0)** | **Movie manager and recommender in Django**<br>Accounts, movies and genres, details and trailers filled in automatically, and recommendations with a BFS graph drawn in D3.js. Tests run on every push. | `Python` `Django 5.2` `PostgreSQL` `D3.js` |
 | **[YOLO Camera](https://github.com/imTraed/yolo-camara)** | **Real-time object detection**<br>YOLO26 on webcam or video with GPU/CPU fallback, road mode and Spanish labels. | `Python` `YOLO26` `OpenCV` `PyTorch` |
 | **[Botinsta](https://github.com/imTraed/Botinsta)** | **Instagram growth bot (educational)**<br>Human-like automation with warm-up, active hours, limits and error recovery. Runs on Android with Termux. | `Python` `instagrapi` `Termux` |
 | **[R36S Game Ports](https://github.com/imTraed/Minecraft-PE-R36S-Optimized-Port)** | **Handheld optimization**<br>Minecraft Bedrock port and [Forager fixes](https://github.com/imTraed/Forager-Port-R36S-Fixes) for R36S / ArkOS. | `Shell` `Linux` `ArkOS` |
@@ -96,6 +100,7 @@ Private code. Each repository is a showcase with screenshots and a description o
 | **[Trackup RPA for NALUEC](https://github.com/imTraed/naluec-trackup-rpa)** | **Accounting automation**<br>Robot that downloads and organizes every report of a company from Contífico, with licensing and encrypted credentials. | `Python` `Selenium` `Tkinter` |
 | **[DevIA Lead Bot](https://github.com/imTraed/devia-lead-bot)** | **Prospecting tool**<br>Google Maps business capture, local mini-CRM and verified WhatsApp follow-up. | `Python` `Selenium` `Playwright` `SQLite` |
 | **[CASANO QR Menu](https://github.com/imTraed/casano-menu-qr)** | **Digital menu for a food shop**<br>QR menu with an admin panel, instant price updates and printable table cards. | `React` `TypeScript` `Cloudflare Workers` |
+| **[Teclea2](https://itraed.com/teclea2/)** | **Remote computer repair, from Ecuador to anywhere**<br>Live website in a hand-drawn style, with its own typeface. | `HTML` `CSS` `JavaScript` |
 | **[devIA Website](https://github.com/imTraed/devia-agency-web)** | **Agency website**<br>Interface-style site with four full-screen panels and a dedicated mobile experience. | `HTML` `CSS` `JavaScript` |
 | **[Be Models Website](https://github.com/imTraed/bemodels-web)** | **Website proposal**<br>Editorial full-screen project slider and galleries for a modeling agency. | `Tailwind CSS` `GSAP` |
 
